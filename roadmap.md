@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Marketing: assess recent traffic, current offer, and SEO basics; recommend the next growth action
+
 - [ ] Android: package the current web app as an APK and make the shared layout fill available screen sizes
 
 - [ ] Guru Voice AI: secure premium voice conversation with real finance context
